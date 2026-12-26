@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?><fdroid><repo icon="icon.png" name="Kolahal" pubkey="30820514308202fca003020102020900959ccc70fc9ef33e300d06092a864886f70d01010b050030373110300e060355040a13074b6f6c6168616c312330210603550403131a4b6f6c6168616c20462d44726f6964207265706f7369746f72793020170d3236313232323034303330385a180f32303534303530393034303330385a30373110300e060355040a13074b6f6c6168616c312330210603550403131a4b6f6c6168616c20462d44726f6964207265706f7369746f727930820222300d06092a864886f70d01010105000382020f003082020a0282020100e5e98eac2f402fa7fbb44126b098d6e211ee13d2d9e049b08562f919cb9a5491de1f53ac27d3a7710b6dfa3a1aa6ab3c581943caa8622e54ddc272746c400de49272ddd7948e8917a855932a88460206de4508f97b08c6e6c0e368c5c3681e91c53ff88558aa9a34eebe0a0a84d66389a25cca10ca69006863be4684a9ef6802f2604527e42a5dfafd129677b0385817af115ddf04218b7aace1e8ad716626ae4669ab973d426464409a399b90980d275d50223017cf8d22a29f03a786ce6bb604a596f9a8968679b6f9250cb2534f60ec4ad1aa6252e824502c39fbe37a5d81a27fe3bc29098f16157ae708e594af7d581f5f1c2c24969ecbcd095fdde24784500271dee915f86f460057d391143105829999f2c095e1825f6d65bdd475110b0983526a3fb7a4f76921804a8ee24c7a41f8e5eb88ba785b3849954cf7a1563cec81f09d62f3765403bc17a1e00af2c46bd0d5251b15243d1afb00312212c373e3ec6f6c753bc788332cfc34cc2654ea14c982b9a369f2422bfdcb16cbb2993ea2d1454600b64c7d573f75f24c799bac73c590659705c1f5c692dc3361950a8b24fcf57329eefbb832328833aeb485fec68cf3b19663bdf8f2c651985d89dca003ca6a13ececa7582204a57d86d801146b29734a9d1c7e94f4f9518dc7f53903e41067ffbd4799e5285141f769f4c716fc19be85b9dbbbb769b6e634647945470203010001a321301f301d0603551d0e04160414b84391e46aef2a9562c99448f85c4b0f13871738300d06092a864886f70d01010b05000382020100c0ec2a0985bc9f616f2885cfa7ae8786040fd9b34c77e3de80b1f3b41d1aa40abe9a73614df1cd29975d1942440f2b88832388747f5173538b7fc855696cb306df499713394f396eeab182cb631c5eb76785e484c79f2a0efaa39758083485008090e71526941c6a3fb7a05faf8beacef52fbb2c6ff45dd96e65846ac99809a37edfdc1b2d75f3036f7fa632b0edd36a57387e65f0a380f62dad1eb22e81a6c93d2380a09c5aa26805cca8380af324e8264c7fdf03c2fbf2db657c6fda1ca63456fdd9eed8d1f7ba8b79d769c6c979245759e8028fd8a225eb99b3f8741ad3b8da252af4c573abd7457e56798434c4df776d47ef5b7154f40abc5d750969d0b2606b2698667414bdc198ded1dce09427b2d9144c2b390a20795844591800a3d0bfb1226b5dfc56783226b4626b8820de35b27b58c79969101d421c4629ba031d661f24b95f86c866f4fda96feca649d5807f8c7f7f6fcc056740d028d60cae02dcd44add09c1fe6796a24c097b1530a69489e61615f04f7bb005ec2f2d9a3b6cbba58cdc9a5630e06caae44847418c97ae019d3569406695f70596394677135ce7d7f8e2089dad975ad88cb1a817840c079151c48e9a4e56328566af25e8c6ec6bb98041fde9f767e6c787acca64a1d504926780fe72740911758c6a45a5596000beecd310feaae4ec0250a4491a26d9c49c61d542a0adaa0d644d20486e30fb" timestamp="1798275392" url="https://mtwabpin.github.io/kolahal-fdroid/repo" version="20002"><description>Kolahal's own repository, with the full build: the same APKs as on GitHub, signed with the same key. Kolahal is a touch optimized terminal style launcher.</description></repo><application id="com.mtwabpin.kolahal"><id>com.mtwabpin.kolahal</id><added>2026-12-24</added><lastupdated>2026-12-26</lastupdated><name>Kolahal</name><summary>A touch optimized terminal style launcher, extensible with plugins and shaders</summary><desc>THE FULL BUILD
+• The same APKs as on GitHub, with what the Play build leaves out: calls in the log, people found in your contacts, and the Assistant, where you chat with Claude, Gemini or ChatGPT using your own API key.
+• Installs from here, GitHub and Google Play can update each other. An update from here turns a Play install into the full build.
+
+Kolahal is a touch optimized terminal style launcher. Turn on the edge selector and slide a thumb to any app, or type part of its name and press Enter. What you run stays in a log you can tap, swipe and long-press, and everything else is a short command away.
+
+BY TOUCH
+• Turn on the app selector on the screen's edge: slide your thumb through all your apps and lift to open one.
+• Tap a line of the log for its main action; long-press for copy, share, open, run again and more.
+• Swipe a line right to copy it, left to delete it.
+• Gestures that run any command: a double-tap, a swipe up on the prompt, a swipe down on the header if shown.
+• Up to ten widgets pages a swipe away, and a touch key bar while you type.
+• Notes, to-dos, usage and the plugin and shader editors open in their own windows, for Recents and split screen.
+• Double-tap to lock the screen, with an optional accessibility service that only locks it.
+
+BY TYPING
+• The closest match to what you type sits right above your thumb.
+• Instant launch opens an app as soon as the letters match only that app.
+• With an empty prompt, your most-used and pinned apps are one tap away.
+• Aliases for anything you type often, app shortcuts, and every past command one ↑ away.
+
+ALSO IN THE LOG
+• App installs, updates and uninstalls show up as they happen.
+• If you allow it, notifications show up too, with media controls for what's playing.
+
+LITTLE TOOLS BUILT IN
+• A calculator with units and currencies: = 2^10, = 5 km in mi, = 100 usd in eur
+• Notes, to-dos, screen time with unlocks and daily limits: gui notes, gui todo, gui usage
+• Reminders, timers, alarms and your calendar's agenda
+• Torch, volume, ring mode, Do Not Disturb, brightness and rotation from the prompt
+• An RSS and Atom reader with unread counts and OPML import and export
+
+WIDGETS
+• Kolahal's own widgets for to-dos, shortcuts, your agenda, notes and what's playing, and other apps' widgets.
+• Plugins fill widgets too: weather, a countdown, a habit streak and more.
+
+PLUGINS IN LUA OR JAVASCRIPT
+• Run a plugin on a timer, at set times, or on an unlock, plugging in and more.
+• Make a plugin into a command of your own that takes arguments.
+• Pin a status line at the top, post a notification, fetch from the web.
+• Get plugins that people share, such as weather, live scores and terminal screens, or write your own in the editor.
+• Each plugin has a switch for each thing it uses, and runs sandboxed in a separate process.
+
+A SCENE BEHIND IT
+• On Android 13 and newer, shaders you add draw on home: rain, snowfall, mountains in mist, a pond, an old CRT and more.
+• Some are drawn from your screen time and unlocks, such as a candle that burns down through the day.
+• Sliders change a shader, or follow the battery, the time of day or a plugin.
+• A scene can also be your phone's live wallpaper, and you can write shaders of your own.
+
+MAKE IT YOURS
+• Thirteen color themes, four in your wallpaper's colors, and a theme builder with a live preview
+• Five monospace fonts, one you import, or your phone's own font
+• Home on a character grid, like a terminal, with full-screen screens and a screensaver
+
+PRIVATE BY DESIGN
+• No account, no ads, no analytics: Kolahal sends nothing to its developer.
+• Your data is kept on your phone, and backs up to one file that you keep.
+• Crash reports stay on your phone until you choose to email one.
+• One command scrambles the text on home before you record or share the screen.
+
+WORK PROFILE AND PRIVATE SPACE
+• Their apps sit in your list, badged; pause or resume the work profile with a tap or a command.
+</desc><license>GPL-3.0-only</license><categories>System,Theming</categories><category>System</category><web>https://mtwabpin.github.io/kolahal/</web><source>https://github.com/mtwabpin/kolahal</source><tracker>https://github.com/mtwabpin/kolahal/issues</tracker><changelog>https://github.com/mtwabpin/kolahal/releases</changelog><author>mtwabpin</author><marketversion>1.19.0</marketversion><marketvercode>88</marketvercode><package><version>1.19.0</version><versioncode>88</versioncode><apkname>kolahal-1.19.0.apk</apkname><hash type="sha256">9fdf0be2564970956116f305bfe7f36740e74ec70a70d74ed6a12b2e870c4ee1</hash><size>20397647</size><sdkver>28</sdkver><targetSdkVersion>37</targetSdkVersion><added>2026-12-26</added><sig>ecd5710011095a6d34c303d52d069f71</sig><permissions>ACCESS_HIDDEN_PROFILES,ACCESS_NETWORK_STATE,ACCESS_NOTIFICATION_POLICY,ACCESS_WIFI_STATE,EXPAND_STATUS_BAR,FOREGROUND_SERVICE,INTERNET,PACKAGE_USAGE_STATS,POST_NOTIFICATIONS,READ_CALENDAR,READ_CALL_LOG,READ_CONTACTS,RECEIVE_BOOT_COMPLETED,REQUEST_DELETE_PACKAGES,REQUEST_INSTALL_PACKAGES,SCHEDULE_EXACT_ALARM,SET_WALLPAPER,SYSTEM_ALERT_WINDOW,USE_BIOMETRIC,WAKE_LOCK,WRITE_SETTINGS,com.android.alarm.permission.SET_ALARM,com.mtwabpin.kolahal.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION,com.termux.permission.RUN_COMMAND</permissions><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode></package><package><version>1.18.0</version><versioncode>87</versioncode><apkname>kolahal-1.18.0.apk</apkname><hash type="sha256">c7b20a5227539120c9f9cdc9954f9e9f8def54572139341b5769a70c157be82f</hash><size>20425980</size><sdkver>28</sdkver><targetSdkVersion>37</targetSdkVersion><added>2026-12-25</added><sig>ecd5710011095a6d34c303d52d069f71</sig><permissions>ACCESS_HIDDEN_PROFILES,ACCESS_NETWORK_STATE,ACCESS_NOTIFICATION_POLICY,ACCESS_WIFI_STATE,EXPAND_STATUS_BAR,FOREGROUND_SERVICE,INTERNET,PACKAGE_USAGE_STATS,POST_NOTIFICATIONS,READ_CALENDAR,READ_CALL_LOG,READ_CONTACTS,RECEIVE_BOOT_COMPLETED,REQUEST_DELETE_PACKAGES,REQUEST_INSTALL_PACKAGES,SCHEDULE_EXACT_ALARM,SET_WALLPAPER,SYSTEM_ALERT_WINDOW,USE_BIOMETRIC,WAKE_LOCK,WRITE_SETTINGS,com.android.alarm.permission.SET_ALARM,com.mtwabpin.kolahal.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION,com.termux.permission.RUN_COMMAND</permissions><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode></package><package><version>1.17.1</version><versioncode>86</versioncode><apkname>kolahal-1.17.1.apk</apkname><hash type="sha256">9b87761a5e51f10fcdabcbeab6dbf326f2fff03b9b6b8f3b5038e77d75462b22</hash><size>20262048</size><sdkver>28</sdkver><targetSdkVersion>37</targetSdkVersion><added>2026-12-24</added><sig>ecd5710011095a6d34c303d52d069f71</sig><permissions>ACCESS_HIDDEN_PROFILES,ACCESS_NETWORK_STATE,ACCESS_NOTIFICATION_POLICY,ACCESS_WIFI_STATE,EXPAND_STATUS_BAR,FOREGROUND_SERVICE,INTERNET,PACKAGE_USAGE_STATS,POST_NOTIFICATIONS,READ_CALENDAR,READ_CALL_LOG,READ_CONTACTS,RECEIVE_BOOT_COMPLETED,REQUEST_DELETE_PACKAGES,REQUEST_INSTALL_PACKAGES,SCHEDULE_EXACT_ALARM,SET_WALLPAPER,SYSTEM_ALERT_WINDOW,USE_BIOMETRIC,WAKE_LOCK,WRITE_SETTINGS,com.android.alarm.permission.SET_ALARM,com.mtwabpin.kolahal.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION,com.termux.permission.RUN_COMMAND</permissions><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode></package></application></fdroid>
